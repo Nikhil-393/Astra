@@ -1,0 +1,42 @@
+{
+  "experiment_id": "44212248-30a9-4193-a81f-28c4c8a5e972",
+  "dataset_id": "693ff231-4f0a-4ecf-be29-b14967bf79e4",
+  "source_type": "SIMULATED",
+  "run_count": 103,
+  "scenario_count": 102,
+  "sample_count": 56800,
+  "split": {
+    "strategy": "chronological_complete_run_groups",
+    "train_runs": 61,
+    "validation_runs": 21,
+    "test_runs": 21
+  },
+  "future_horizon_steps": 5,
+  "random_seed": 42,
+  "registered_model_count": 16,
+  "activated_final_experiment_model_count": 0,
+  "held_out_highlights": {
+    "communication_isolation_forest_f1": 0.8701754385964913,
+    "power_isolation_forest_f1": 1.0,
+    "propulsion_isolation_forest_f1": 0.927710843373494,
+    "thermal_isolation_forest_f1": 0.6631016042780749,
+    "communication_risk_f1": 0.0,
+    "power_risk_f1": 0.0,
+    "propulsion_risk_f1": 0.0,
+    "thermal_risk_f1": 0.0
+  },
+  "live_recovery": {
+    "failed_plan_id": "85f62223-b1f8-4404-914b-8a414d02f9f0",
+    "status": "FAILED",
+    "method": "OBJECTIVE_BASELINE",
+    "observed_packet_delivery_ratio": [0.04992517371298721, 0.04961897652426477, 0.04975383362749302],
+    "pre_injection_lower_bound": 0.9886808787
+  },
+  "limitations": [
+    "Synthetic scores do not represent real spacecraft performance.",
+    "Held-out risk recall was weak or absent.",
+    "No genuine live successful objective recovery was demonstrated.",
+    "PyTorch/LSTM was not executed.",
+    "PostgreSQL and Docker were not available."
+  ]
+}

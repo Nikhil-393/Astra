@@ -1,0 +1,108 @@
+from enum import StrEnum
+
+
+class Subsystem(StrEnum):
+    POWER = "POWER"
+    THERMAL = "THERMAL"
+    COMMUNICATION = "COMMUNICATION"
+    PROPULSION = "PROPULSION"
+
+
+class DataSourceType(StrEnum):
+    SIMULATED = "SIMULATED"
+    IMPORTED_DATASET = "IMPORTED_DATASET"
+
+
+class DataQuality(StrEnum):
+    VALID = "VALID"
+    SUSPECT = "SUSPECT"
+    INVALID = "INVALID"
+    MISSING = "MISSING"
+
+
+class RunStatus(StrEnum):
+    QUEUED = "QUEUED"
+    RUNNING = "RUNNING"
+    PAUSED = "PAUSED"
+    COMPLETED = "COMPLETED"
+    STOPPED = "STOPPED"
+    FAILED = "FAILED"
+
+
+class PlanStatus(StrEnum):
+    PROPOSED = "PROPOSED"
+    BLOCKED = "BLOCKED"
+    PENDING_APPROVAL = "PENDING_APPROVAL"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    EXECUTING = "EXECUTING"
+    VERIFIED = "VERIFIED"
+    FAILED = "FAILED"
+    ABORTED = "ABORTED"
+    CANCELLED = "CANCELLED"
+    INCOMPLETE = "INCOMPLETE"
+
+
+class DiagnosisStatus(StrEnum):
+    CANDIDATES = "CANDIDATES"
+    UNKNOWN = "UNKNOWN"
+    INSUFFICIENT_DATA = "INSUFFICIENT_DATA"
+
+
+class ProfileStatus(StrEnum):
+    DRAFT = "DRAFT"
+    ACTIVE = "ACTIVE"
+    RETIRED = "RETIRED"
+
+
+class SourcePolicy(StrEnum):
+    SIMULATED_ONLY = "SIMULATED_ONLY"
+    SIMULATED_WITH_READ_ONLY_IMPORTS = "SIMULATED_WITH_READ_ONLY_IMPORTS"
+
+
+class DetectorKind(StrEnum):
+    RULE = "RULE"
+    MODEL = "MODEL"
+
+
+class Severity(StrEnum):
+    INFO = "INFO"
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+
+
+class AnomalyStatus(StrEnum):
+    OPEN = "OPEN"
+    ACKNOWLEDGED = "ACKNOWLEDGED"
+    RESOLVED = "RESOLVED"
+    FALSE_POSITIVE = "FALSE_POSITIVE"
+
+
+class PredictionStatus(StrEnum):
+    AVAILABLE = "AVAILABLE"
+    INSUFFICIENT_DATA = "INSUFFICIENT_DATA"
+    UNAVAILABLE = "UNAVAILABLE"
+
+
+class ActionStatus(StrEnum):
+    PENDING = "PENDING"
+    RUNNING = "RUNNING"
+    SUCCEEDED = "SUCCEEDED"
+    FAILED = "FAILED"
+    ABORTED = "ABORTED"
+    INCOMPLETE = "INCOMPLETE"
+
+
+class ModelTask(StrEnum):
+    ANOMALY_DETECTION = "ANOMALY_DETECTION"
+    FAULT_CLASSIFICATION = "FAULT_CLASSIFICATION"
+    RISK_ESTIMATION = "RISK_ESTIMATION"
+
+
+class ModelStatus(StrEnum):
+    REGISTERED = "REGISTERED"
+    VALIDATED = "VALIDATED"
+    ACTIVE = "ACTIVE"
+    RETIRED = "RETIRED"
+    REJECTED = "REJECTED"

@@ -1,0 +1,2 @@
+-r ..\backend\requirements.txt
+torch>=2.6,<3.0
